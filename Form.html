@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <form action="success.html">
+        <h1><b><center>Student Registration Form</center></b></h1>
+        <label >Student id :  </label>
+        <input type="number" required ><br><br>
+        <label>Student name :</label>
+        <input type="text" placeholder="First Name" required> - 
+        <input type="text" placeholder="Last Name" required> <br> <br>
+        <label>Father name :</label>
+        <input type="text" required><br><br>
+        <label>Date of birth :</label>
+        <input type="number" min="1" max="31" placeholder="DD"> - 
+        <input type="number" min="1" max="12" placeholder="MM"> - 
+        <input type="number"  min="1980" max="2026" placeholder="YYYY" > <br><br>
+        <label>Mobile no :</label>
+        <input type="number" required value="91" min="91" max="91"> - 
+        <input type="number" placeholder="Enter 10 digit mobile number"> <br><br>
+        <label>Email id :</label>
+        <input type="email" required > <br><br>
+        <label>Password :</label>
+        <input type="password"  minlength="8"><br><br>
+        <label>Gender :</label>
+        <input type="radio" name="Gender" id="m"> <label for="m">Male</label> 
+        <input type="radio" name="Gender" id="f"><label for="f">Female</label><br><br>
+        <label>Department :</label>
+        <input type="checkbox" id="a"><label for="a">CSE</label>
+        <input type="checkbox" id="b"><label for="b">IT</label>
+        <input type="checkbox" id="c"><label for="c">ECE</label>
+        <input type="checkbox" id="d"><label for="d">Civil</label>
+        <input type="checkbox" id="e"><label for="e">Mech</label><br><br>
+        <label>Course :</label>
+        <select>
+            <option value=""> -------------select------------- </option>
+            <option value="CSE">CSE</option>
+            <option value="DS">DS</option>
+            <option value="AIML">AIML</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+            <option value="Civil">Civil</option>
+            <option value="Mech">Mech</option>
+        
+        </select><br><br>
+        <label>Student photo :</label>
+        <input type="file"><br><br>
+        <label>City :</label>
+        <input type="text"><br><br>
+        <label>Address :</label>
+        <input type="text"><br><br>
+        
+        
+
+
+        <center>
+        <input type="reset">
+        <input type="submit" value="Register">
+        </center>
+    </form>
+</body>
+</html>
